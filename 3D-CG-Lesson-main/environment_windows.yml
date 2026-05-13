@@ -1,0 +1,24 @@
+name: env2026
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.9
+  - numpy=1.26
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyter
+  - pillow
+  - opencv
+  - pygame
+  - moderngl
+  - lightgbm
+  - xgboost
+  - wxpython
+  - pip
+  - pip:
+      - optuna
+      - seaborn-analyzer
